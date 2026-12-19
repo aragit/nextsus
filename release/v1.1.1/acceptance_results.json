@@ -1,0 +1,83 @@
+{
+  "all_pass": true,
+  "candidate_ws_rows": {
+    "actual": 18969,
+    "expected": 18969,
+    "pass": true
+  },
+  "disposition_counts": {
+    "deferred": 3625,
+    "outside": 40399,
+    "pass": true,
+    "retained": 15344
+  },
+  "exact_ws_variant_one_to_one": {
+    "pass": true
+  },
+  "fail_closed": {
+    "01156": {
+      "actual": "DEFERRED_NOT_SELECTABLE",
+      "expected": "DEFERRED_NOT_SELECTABLE",
+      "pass": true
+    },
+    "53544": {
+      "actual": "UNKNOWN_WS_SRVC_CODE",
+      "expected": "UNKNOWN_WS_SRVC_CODE",
+      "pass": true
+    },
+    "91966": {
+      "actual": "OUTSIDE_NOT_SELECTABLE",
+      "expected": "OUTSIDE_NOT_SELECTABLE",
+      "pass": true
+    },
+    "93795": {
+      "actual": "OUTSIDE_NOT_SELECTABLE",
+      "expected": "OUTSIDE_NOT_SELECTABLE",
+      "pass": true
+    },
+    "B1156": {
+      "actual": "OUTSIDE_NOT_SELECTABLE",
+      "expected": "OUTSIDE_NOT_SELECTABLE",
+      "pass": true
+    },
+    "NI1966": {
+      "actual": "OUTSIDE_NOT_SELECTABLE",
+      "expected": "OUTSIDE_NOT_SELECTABLE",
+      "pass": true
+    },
+    "NI4139": {
+      "actual": "DEFERRED_NOT_SELECTABLE",
+      "expected": "DEFERRED_NOT_SELECTABLE",
+      "pass": true
+    },
+    "NOT_A_SOURCE_CODE": {
+      "actual": "UNKNOWN_WS_SRVC_CODE",
+      "expected": "UNKNOWN_WS_SRVC_CODE",
+      "pass": true
+    }
+  },
+  "frozen_v1_1_immutable": true,
+  "no_gsrv_selection_shift": {
+    "exact_ws_variant_identity": true,
+    "nonselectable_gSrv_reference_rejected": true,
+    "pass": true,
+    "shared_gSrvCode_groups": 2576,
+    "unknown_gSrv_reference_rejected": true
+  },
+  "source_field_parity_catalogue": {
+    "pass": true
+  },
+  "source_field_parity_register": {
+    "pass": true
+  },
+  "source_row_count": {
+    "actual": 59368,
+    "expected": 59368,
+    "pass": true
+  },
+  "source_unique_wsSrvCode": {
+    "actual": 59368,
+    "expected": 59368,
+    "pass": true
+  }
+}

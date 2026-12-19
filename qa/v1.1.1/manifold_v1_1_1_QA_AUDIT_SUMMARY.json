@@ -1,0 +1,63 @@
+{
+  "audit_title": "Manifold v1.1.1 Independent QA Audit",
+  "source_file": "doctor_search_catalogue_flat-2.csv",
+  "source_rows": 15344,
+  "source_unique_wsSrvCode": 15344,
+  "full_file_inspected": true,
+  "individual_findings": 441,
+  "unique_ws_in_any_finding": 437,
+  "unique_flagged_ws_excluding_acceptable": 430,
+  "acceptable_group_ws": 7,
+  "classification_counts": {
+    "CONFIRMED_STRUCTURAL_INCONSISTENCY": 10,
+    "SUSPICIOUS_COMBINATION_REPRESENTATION": 414,
+    "ACCEPTABLE_GROUP_OR_PROPRIETARY_NAME": 7,
+    "PHARMACIST_REVIEW_REQUIRED": 10
+  },
+  "issue_area_counts": {
+    "preferred_name": 4,
+    "strength": 3,
+    "ingredient_components": 433,
+    "package_size": 1
+  },
+  "severity_counts": {
+    "HIGH": 91,
+    "CRITICAL": 6,
+    "MEDIUM": 337,
+    "LOW": 7
+  },
+  "known_findings_verification": {
+    "WS_73554_BIMATOPROST_float": "CONFIRMED",
+    "WS_65754_PEDITRACE": "CONFIRMED",
+    "WS_65755_ADDAMEL_N": "CONFIRMED",
+    "WS_65762_SOLUVIT_N": "CONFIRMED",
+    "WS_67122_52295_60769_puff_conflict": "CONFIRMED",
+    "CO_AMOXICLAV_count": 80,
+    "CO_AMOXICLAV_prior_estimate_80": "CONFIRMED exact 80",
+    "group_code_combo_count": 238,
+    "group_code_prior_estimate_228": "REVISED to 238"
+  },
+  "prior_estimates_reconciliation": {
+    "CO_AMOXICLAV_80": "CONFIRMED (80)",
+    "group_products_228": "REVISED to 238",
+    "total_multi_active_opaque_300plus": "REVISED to 430 flagged unique WS"
+  },
+  "artifacts": {
+    "ALL_FLAGGED_SOURCE_ROWS": "manifold_v1_1_1_ALL_FLAGGED_SOURCE_ROWS.csv",
+    "ISSUE_DETAILS": "manifold_v1_1_1_ISSUE_DETAILS.csv",
+    "ACCEPTABLE_GROUP_REPRESENTATIONS": "manifold_v1_1_1_ACCEPTABLE_GROUP_REPRESENTATIONS.csv"
+  },
+  "limitations": [
+    "No external formulary used to invent missing ingredient lists",
+    "Group-code products flagged as suspicious due to opaque labels, not proven wrong strengths",
+    "Blank package_size not treated as error",
+    "Single-ingredient concentration expressions (Xmg/1mL, Xmcg/1dose) not flagged",
+    "This source file still contains 15,344 selectable rows including the three known exclusion candidates"
+  ],
+  "artifact_sha256": {
+    "ALL_FLAGGED_SOURCE_ROWS": "e7af4853e553f5427fc93fe2637e25abe53d1517e4a82c48853eb6f9c961af7d",
+    "ISSUE_DETAILS": "ded11ab3467e7c2b4624301c298ad799b7de1fa3047560fb7df740f336b8d70a",
+    "ACCEPTABLE_GROUP_REPRESENTATIONS": "7c7213718f06ef4657ecf5ae0bd042ff215377034ea1c963887232b82deb1ba8",
+    "QA_AUDIT_SUMMARY": "f8d569278239745850a64617abf35dca02d250f83391b2d5df1d08904b493a99"
+  }
+}

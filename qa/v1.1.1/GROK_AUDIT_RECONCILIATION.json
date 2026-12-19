@@ -1,0 +1,52 @@
+{
+  "total_source_rows": 15344,
+  "unique_source_identifiers": 15344,
+  "unique_flagged_ws_codes": 430,
+  "individual_findings_total": 441,
+  "unique_ws_codes_any_finding": 437,
+  "ws_codes_with_multiple_findings": 3,
+  "classification_counts": {
+    "CONFIRMED_STRUCTURAL_INCONSISTENCY": 10,
+    "SUSPICIOUS_COMBINATION_REPRESENTATION": 414,
+    "ACCEPTABLE_GROUP_OR_PROPRIETARY_NAME": 7,
+    "PHARMACIST_REVIEW_REQUIRED": 10
+  },
+  "severity_counts": {
+    "HIGH": 91,
+    "CRITICAL": 6,
+    "MEDIUM": 337,
+    "LOW": 7
+  },
+  "issue_area_counts": {
+    "preferred_name": 4,
+    "strength": 3,
+    "ingredient_components": 433,
+    "package_size": 1
+  },
+  "acceptable_group_representations": 7,
+  "flagged_ws_excluding_acceptable": 430,
+  "classification_breakdown": {
+    "CONFIRMED_STRUCTURAL_INCONSISTENCY": 10,
+    "SUSPICIOUS_COMBINATION_REPRESENTATION": 414,
+    "ACCEPTABLE_GROUP_OR_PROPRIETARY_NAME": 7,
+    "PHARMACIST_REVIEW_REQUIRED": 10
+  },
+  "severity_breakdown": {
+    "HIGH": 91,
+    "CRITICAL": 6,
+    "MEDIUM": 337,
+    "LOW": 7
+  },
+  "source_to_audit_comparison": {
+    "flagged_ws_all_in_source": true,
+    "flagged_values_match_source": true,
+    "finding_ws_all_in_source": true,
+    "flagged_acceptables_excluded": true
+  },
+  "sha256_verification": {
+    "ALL_FLAGGED_SOURCE_ROWS": "MATCH",
+    "ISSUE_DETAILS": "MATCH",
+    "ACCEPTABLE_GROUP_REPRESENTATIONS": "MATCH",
+    "QA_AUDIT_SUMMARY": "MISMATCH"
+  }
+}

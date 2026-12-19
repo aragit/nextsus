@@ -1,0 +1,89 @@
+{
+  "files": {
+    "deferred_to_hybrid.csv": {
+      "bytes": 1693467,
+      "sha256": "a36316f0ac718999eb052cc0563409cdbc44101cfecf34055546e2387a92641c"
+    },
+    "v1_1_linked_views.sql": {
+      "bytes": 1382,
+      "sha256": "9dc427f331703b43d220211f6a1a4740d20ad9b896d2adce89d94ce83fc61ad9"
+    },
+    "complete_handoff_manifest.sha256": {
+      "bytes": 1331,
+      "sha256": "488deb7b924120481bf9c6199da0843e0c333bb5c90a938c71b4a79fbc832921"
+    },
+    "data_dictionary.md": {
+      "bytes": 8537,
+      "sha256": "166bb66cb13852d41a51d6bf4ce81badd3b3221f1c265251c6f825e1db87517a"
+    },
+    "ACCEPTANCE_AND_LIMITATIONS.md": {
+      "bytes": 3035,
+      "sha256": "da3a0bd5c8d7e5a72e957a88c7ce26fcabf314baa12f7f4a1cbd19cc19ac8cd0"
+    },
+    "MANIFOLD_V1_1_1_COMPLETE_DEVELOPER_HANDOFF.zip": {
+      "bytes": 2195206,
+      "sha256": "b13f588ee36a2316ae45e3c9ae0c2c5cf1d0d31d875a8edc6989607a03b3d68a"
+    },
+    "README.md": {
+      "bytes": 2702,
+      "sha256": "f64d64ca1e9a8c1fc4924bcee9ec07519f88974183a8059b64c69515da480d7e"
+    },
+    "INTEGRATION_GUIDE.md": {
+      "bytes": 8653,
+      "sha256": "7a58e128c6006bfc2da19cd2da5ab8efd374baeea7c835d25c2a11aee0f76abd"
+    },
+    "doctor_selectable_catalogue.csv": {
+      "bytes": 7431263,
+      "sha256": "920fbaed8ad260b2ddaba63c9366debf3f6214b3826ec5a56d82003a72126cbd"
+    },
+    "acceptance_results.json": {
+      "bytes": 1896,
+      "sha256": "5952b7e71f4293e4c07e061153c6dded624857a767845dfb28e7c0df319b89b3"
+    },
+    "drug_concepts.csv": {
+      "bytes": 1492152,
+      "sha256": "69f026bb270cd7cfd02af1b1918f88f943e1d79fadb7ef105e6aff58eed61d4b"
+    },
+    "source_disposition_register.csv": {
+      "bytes": 22223930,
+      "sha256": "7a86912e0bb74a59aeb0ea11660a1ad53401a81ca68499a5febcad9d772939dd"
+    },
+    "drug_variants.csv": {
+      "bytes": 8211367,
+      "sha256": "2a0034ee989d9aa2f04c8f0b86a345b2d82b477789d3811a5783e970ba20242a"
+    },
+    "concept_id_aliases.csv": {
+      "bytes": 869329,
+      "sha256": "ac3b660612b1c78fbd1c95ccd26e9c63f3a56710f8922aa0531652505a9cb108"
+    },
+    "complete_handoff_manifest.json": {
+      "bytes": 2293,
+      "sha256": "d979225a302c5db6994727a6548501b3fcc22752fbbca2ea974635e52196f699"
+    },
+    "v1.1.1_release_backup.zip": {
+      "bytes": 2434833,
+      "sha256": "bdb00b2f1e8aca70d262f2669fa87719ea6949797715e2478851dd7283b1aa4f"
+    },
+    "release_manifest.json": {
+      "bytes": 5674,
+      "sha256": "46e13bcbb54a18568f62e65a9fc01c3736baaeef328b907a660e77fbf87ea629"
+    },
+    "tamin_code_crosswalk.csv": {
+      "bytes": 7028352,
+      "sha256": "b63ead931e6986333a65b027c335108c9c3e44db0157285c6df996d0ea91aca2"
+    },
+    "drug_concept_ingredients.csv": {
+      "bytes": 454711,
+      "sha256": "d6e89f671031464fa4da830f1b33cfe114a1fe6d9e2c9cc66f696e7d0f8338c5"
+    },
+    "release_manifest.sha256": {
+      "bytes": 651,
+      "sha256": "aa34464322d8c28c17bfad5052a46399eca47eeff94559491a20c8a0f9a327b5"
+    },
+    "doctor_search_catalogue_flat.csv": {
+      "bytes": 11613686,
+      "sha256": "e44ae0e62e66743a1eac2246c0baf3331df780b58eecc547384c29844929ed90"
+    }
+  },
+  "note": "Manifest covers all 17 files in the hand‑off package. SHA‑256 of the manifest itself is not included."
+}

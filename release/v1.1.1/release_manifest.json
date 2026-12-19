@@ -1,0 +1,165 @@
+{
+  "acceptance": {
+    "all_pass": true,
+    "candidate_ws_rows": {
+      "actual": 18969,
+      "expected": 18969,
+      "pass": true
+    },
+    "disposition_counts": {
+      "deferred": 3625,
+      "outside": 40399,
+      "pass": true,
+      "retained": 15344
+    },
+    "exact_ws_variant_one_to_one": {
+      "pass": true
+    },
+    "fail_closed": {
+      "01156": {
+        "actual": "DEFERRED_NOT_SELECTABLE",
+        "expected": "DEFERRED_NOT_SELECTABLE",
+        "pass": true
+      },
+      "53544": {
+        "actual": "UNKNOWN_WS_SRVC_CODE",
+        "expected": "UNKNOWN_WS_SRVC_CODE",
+        "pass": true
+      },
+      "91966": {
+        "actual": "OUTSIDE_NOT_SELECTABLE",
+        "expected": "OUTSIDE_NOT_SELECTABLE",
+        "pass": true
+      },
+      "93795": {
+        "actual": "OUTSIDE_NOT_SELECTABLE",
+        "expected": "OUTSIDE_NOT_SELECTABLE",
+        "pass": true
+      },
+      "B1156": {
+        "actual": "OUTSIDE_NOT_SELECTABLE",
+        "expected": "OUTSIDE_NOT_SELECTABLE",
+        "pass": true
+      },
+      "NI1966": {
+        "actual": "OUTSIDE_NOT_SELECTABLE",
+        "expected": "OUTSIDE_NOT_SELECTABLE",
+        "pass": true
+      },
+      "NI4139": {
+        "actual": "DEFERRED_NOT_SELECTABLE",
+        "expected": "DEFERRED_NOT_SELECTABLE",
+        "pass": true
+      },
+      "NOT_A_SOURCE_CODE": {
+        "actual": "UNKNOWN_WS_SRVC_CODE",
+        "expected": "UNKNOWN_WS_SRVC_CODE",
+        "pass": true
+      }
+    },
+    "frozen_v1_1_immutable": true,
+    "no_gsrv_selection_shift": {
+      "pass": true,
+      "shared_gSrvCode_groups": 2576,
+      "unknown_gSrv_reference_rejected": true
+    },
+    "source_field_parity_catalogue": {
+      "pass": true
+    },
+    "source_field_parity_register": {
+      "pass": true
+    },
+    "source_row_count": {
+      "actual": 59368,
+      "expected": 59368,
+      "pass": true
+    },
+    "source_unique_wsSrvCode": {
+      "actual": 59368,
+      "expected": 59368,
+      "pass": true
+    }
+  },
+  "base_release": "deliverables/drug_dev_interim_v1_1 (unchanged)",
+  "counts": {
+    "candidate_ws_rows": 18969,
+    "deferred_rows": 3625,
+    "doctor_selectable_rows": 15344,
+    "outside_rows": 40399,
+    "retained_distinct_concepts": 3741,
+    "retained_rows": 15344,
+    "source_disposition_rows": 59368,
+    "source_rows": 59368,
+    "source_unique_wsSrvCode": 59368,
+    "v1_1_aliases": 3741,
+    "v1_1_concepts": 3741,
+    "v1_1_crosswalk": 15344,
+    "v1_1_deferred": 3625,
+    "v1_1_ingredient_rows": 4039,
+    "v1_1_variants": 15344
+  },
+  "files": {
+    "doctor_selectable_catalogue.csv": {
+      "bytes": 7431263,
+      "sha256": "920fbaed8ad260b2ddaba63c9366debf3f6214b3826ec5a56d82003a72126cbd"
+    },
+    "source_disposition_register.csv": {
+      "bytes": 22223930,
+      "sha256": "7a86912e0bb74a59aeb0ea11660a1ad53401a81ca68499a5febcad9d772939dd"
+    },
+    "release_notes.md": {
+      "bytes": 3798,
+      "sha256": "24c24bb9d92f9d8c50a365c1ba6497b03a68c90ff79368333576bcc4cc0eaf8e"
+    },
+    "v1_1_linked_views.sql": {
+      "bytes": 1382,
+      "sha256": "9dc427f331703b43d220211f6a1a4740d20ad9b896d2adce89d94ce83fc61ad9"
+    },
+    "v1_1_table_link_manifest.csv": {
+      "bytes": 2143,
+      "sha256": "9c978520fba21690394a9c17923d6cfa505b384689600f4760e251e997d3d2ed"
+    },
+    "acceptance_results.json": {
+      "bytes": 1896,
+      "sha256": "5952b7e71f4293e4c07e061153c6dded624857a767845dfb28e7c0df319b89b3"
+    },
+    "doctor_search_catalogue_flat.csv": {
+      "bytes": 11613686,
+      "sha256": "e44ae0e62e66743a1eac2246c0baf3331df780b58eecc547384c29844929ed90"
+    }
+  },
+  "inputs": {
+    "v1_1/concept_id_aliases.csv": "ac3b660612b1c78fbd1c95ccd26e9c63f3a56710f8922aa0531652505a9cb108",
+    "v1_1/data_dictionary.md": "166bb66cb13852d41a51d6bf4ce81badd3b3221f1c265251c6f825e1db87517a",
+    "v1_1/deferred_to_hybrid.csv": "a36316f0ac718999eb052cc0563409cdbc44101cfecf34055546e2387a92641c",
+    "v1_1/drug_concept_ingredients.csv": "d6e89f671031464fa4da830f1b33cfe114a1fe6d9e2c9cc66f696e7d0f8338c5",
+    "v1_1/drug_concepts.csv": "69f026bb270cd7cfd02af1b1918f88f943e1d79fadb7ef105e6aff58eed61d4b",
+    "v1_1/drug_variants.csv": "2a0034ee989d9aa2f04c8f0b86a345b2d82b477789d3811a5783e970ba20242a",
+    "v1_1/qa_report.md": "e469935ddc07199c4d887107196a04cb68312855e163ffa3f34210393ff8f844",
+    "v1_1/release_manifest.json": "4221e9fdf30b18d22a17d21081746cbdd1f1ce97f9b8202b8670247e64c62e60",
+    "v1_1/release_manifest.sha256": "6e335170f9b6b7acd0ef47382754bfabce40676046adf8d4d2fd475d0d03deec",
+    "v1_1/tamin_code_crosswalk.csv": "b63ead931e6986333a65b027c335108c9c3e44db0157285c6df996d0ea91aca2"
+  },
+  "note": "Manifest intentionally contains no self-checksum entry. Use release_manifest.sha256 for detached verification.",
+  "policy": {
+    "candidate_gSrvCode_role": "in-memory non-authoritative candidate",
+    "frozen_v1_1_modified": false,
+    "gSrvCode_role": "source/reference only",
+    "selection_key": "exact wsSrvCode only"
+  },
+  "release_id": "drug_dev_interim_v1_1_1",
+  "release_label": "HIGH_CONFIDENCE_DETERMINISTIC_INTERIM_V1_1_1 — NOT PHARMACIST_CERTIFIED",
+  "source_population_reconciliation_sha256": "cfde060f2d14db33d9445d28b77de02c4d552c500003646ef80f22d610d7dd5e",
+  "source_workbook": "Tamin-drugs.xlsx",
+  "source_workbook_sha256": "22b479d3e201477e520ee121ad0b0892ee883bc228a9eba09cc749d8d13233a3",
+  "v1_1_manifest_counts": {
+    "concepts_identity_recomputed": 120,
+    "deferred_rows": 3625,
+    "deferred_unique_wsSrvCode": 3625,
+    "delivery_concepts": 3741,
+    "ingredient_component_rows": 4039,
+    "input_candidate_rows": 18969,
+    "retained_unique_wsSrvCode": 15344,
+    "retained_variant_rows": 15344
+  }
+}
